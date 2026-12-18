@@ -1,0 +1,89 @@
+{
+  "profile": {
+    "name": "Muhammad Zulfi Huda Al-haq",
+    "role": "Automation Engineer",
+    "description": "Automation Engineering graduate with experience in Industrial Automation, PLC Programming, Electrical Design, Research & Development, Industrial Furnace, Continuous Improvement, and Smart Manufacturing. I enjoy solving industrial problems through engineering, automation systems, and innovative product development.",
+    "url": "https://zulfihuda.com/",
+    "email": "hudaa.alhaq@gmail.com",
+    "profiles": [
+      "https://linkedin.com/in/zulfi-huda",
+      "https://github.com/hudaalhaq",
+      "https://www.instagram.com/hudaa_alhaq"
+    ],
+    "cv": "https://zulfihuda.com/assets/CV_Muhammad_Zulfi_Huda.pdf"
+  },
+  "projects": [
+    {
+      "name": "QR Code-Based Tool Management System",
+      "description": "Developed a digital tool management system using QR Codes to streamline borrowing processes, improve inventory tracking, and enhance tool traceability.",
+      "url": "https://zulfihuda.com/project-tool_management.html",
+      "status": "Coming soon"
+    },
+    {
+      "name": "Remote Controlled Demolition Robot",
+      "description": "Developed a custom remote-control system for a demolition robot by integrating an in-house controller, improving maintainability and reducing reliance on OEM components",
+      "url": "https://zulfihuda.com/project-demolition.html",
+      "status": "Coming soon"
+    },
+    {
+      "name": "Final Project : Cooling System for a Motor Controller",
+      "description": "Design and optimization of a liquid-cooling system for an electric vehicle motor controller using fuzzy logic control, achieving stable thermal performance and reduced cooling power consumption.",
+      "url": "https://zulfihuda.com/project-thesis.html",
+      "status": "Published"
+    },
+    {
+      "name": "Automatic Busbar Hipot Test",
+      "description": "Automatic hipot testing system to improve quality assurance and reduce manual inspection time.",
+      "url": "https://zulfihuda.com/project-hipot.html",
+      "status": "Published"
+    },
+    {
+      "name": "Wireless Auto Cut-Off Nitrogen",
+      "description": "Wireless nitrogen monitoring system with automatic shut-off feature to improve safety and efficiency.",
+      "url": "https://zulfihuda.com/project-nitrogen.html",
+      "status": "Published"
+    },
+    {
+      "name": "Chamber Burner in Test",
+      "description": "Designed and developed a chamber burner for durability testing by connecting devices to a load and operating them continuously for 8 hours at 80°C.",
+      "url": "https://zulfihuda.com/project-burner.html",
+      "status": "Coming soon"
+    },
+    {
+      "name": "Oil Navigation",
+      "description": "Designed and developed a remote-controlled mini boat for oil spill detection under an industrial project collaboration with PT Pertamina Trans Kontinental",
+      "url": "https://zulfihuda.com/project-oilnav.html",
+      "status": "Published"
+    },
+    {
+      "name": "Anargya EV Mark 3.0",
+      "description": "Electrical wiring, PCB development, safety system, and FMEA documentation for Formula Student Electric Vehicle.",
+      "url": "https://zulfihuda.com/project-mark_3.0.html",
+      "status": "Coming soon"
+    },
+    {
+      "name": "Oil Boom",
+      "description": "Create and design the concept of ship that can be controlled via remote control by technicians to isolate oil spills",
+      "url": "https://zulfihuda.com/project-oil_boom.html",
+      "status": "Published"
+    },
+    {
+      "name": "Prototype of Sorting Machine with Qr Reader",
+      "description": "Developed a PLC-controlled parcel sorting prototype that combines ESP32-CAM QR-code identification, conveyor automation, and pneumatic actuation for automated destination-based routing.",
+      "url": "https://zulfihuda.com/project-sorting.html",
+      "status": "Published"
+    },
+    {
+      "name": "Alintro : IoT-Based Hydroponic System",
+      "description": "Developed an IoT-based vertical hydroponic system integrating NFT technology, automated nutrient circulation, environmental monitoring, and smart control of lighting and protective curtains for efficient urban farming.",
+      "url": "https://zulfihuda.com/project-alintro.html",
+      "status": "Published"
+    }
+  ],
+  "pages": {
+    "home": "https://zulfihuda.com/",
+    "about": "https://zulfihuda.com/#about",
+    "contact": "https://zulfihuda.com/#contact",
+    "legal": "https://zulfihuda.com/legal.html"
+  }
+}

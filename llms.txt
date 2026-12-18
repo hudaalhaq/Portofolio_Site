@@ -1,0 +1,38 @@
+# Muhammad Zulfi Huda Al-haq
+
+> Personal professional portfolio of an Automation Engineer and Automation Engineering graduate from Institut Teknologi Sepuluh Nopember (ITS).
+
+Automation Engineering graduate with experience in Industrial Automation, PLC Programming, Electrical Design, Research & Development, Industrial Furnace, Continuous Improvement, and Smart Manufacturing. I enjoy solving industrial problems through engineering, automation systems, and innovative product development.
+
+The existing About section describes work as a Research & Development Engineer at PT Aldzama, previous internship experience at PT Flextronics Technology Indonesia, and contributions to the ANARGYA ITS Electric Formula Team. This is a portfolio, not an online store or booking service.
+
+## Important pages
+
+- [Homepage](https://zulfihuda.com/): biography, experience, projects, certificates and achievements.
+- [About](https://zulfihuda.com/#about): professional background and education.
+- [Contact](https://zulfihuda.com/#contact): existing email and profile links.
+- [Legal and attribution](https://zulfihuda.com/legal.html): copyright and attribution information.
+- [CV](https://zulfihuda.com/assets/CV_Muhammad_Zulfi_Huda.pdf): existing PDF résumé.
+- [Homepage Markdown](https://zulfihuda.com/index.md): homepage text; also available at / with Accept: text/markdown.
+
+## Projects
+
+- [QR Code-Based Tool Management System](https://zulfihuda.com/project-tool_management.html): Developed a digital tool management system using QR Codes to streamline borrowing processes, improve inventory tracking, and enhance tool traceability. (Coming soon).
+- [Remote Controlled Demolition Robot](https://zulfihuda.com/project-demolition.html): Developed a custom remote-control system for a demolition robot by integrating an in-house controller, improving maintainability and reducing reliance on OEM components (Coming soon).
+- [Final Project : Cooling System for a Motor Controller](https://zulfihuda.com/project-thesis.html): Design and optimization of a liquid-cooling system for an electric vehicle motor controller using fuzzy logic control, achieving stable thermal performance and reduced cooling power consumption. (Published).
+- [Automatic Busbar Hipot Test](https://zulfihuda.com/project-hipot.html): Automatic hipot testing system to improve quality assurance and reduce manual inspection time. (Published).
+- [Wireless Auto Cut-Off Nitrogen](https://zulfihuda.com/project-nitrogen.html): Wireless nitrogen monitoring system with automatic shut-off feature to improve safety and efficiency. (Published).
+- [Chamber Burner in Test](https://zulfihuda.com/project-burner.html): Designed and developed a chamber burner for durability testing by connecting devices to a load and operating them continuously for 8 hours at 80°C. (Coming soon).
+- [Oil Navigation](https://zulfihuda.com/project-oilnav.html): Designed and developed a remote-controlled mini boat for oil spill detection under an industrial project collaboration with PT Pertamina Trans Kontinental (Published).
+- [Anargya EV Mark 3.0](https://zulfihuda.com/project-mark_3.0.html): Electrical wiring, PCB development, safety system, and FMEA documentation for Formula Student Electric Vehicle. (Coming soon).
+- [Oil Boom](https://zulfihuda.com/project-oil_boom.html): Create and design the concept of ship that can be controlled via remote control by technicians to isolate oil spills (Published).
+- [Prototype of Sorting Machine with Qr Reader](https://zulfihuda.com/project-sorting.html): Developed a PLC-controlled parcel sorting prototype that combines ESP32-CAM QR-code identification, conveyor automation, and pneumatic actuation for automated destination-based routing. (Published).
+- [Alintro : IoT-Based Hydroponic System](https://zulfihuda.com/project-alintro.html): Developed an IoT-based vertical hydroponic system integrating NFT technology, automated nutrient circulation, environmental monitoring, and smart control of lighting and protective curtains for efficient urban farming. (Published).
+
+## Agent interfaces
+
+- [Sitemap](https://zulfihuda.com/sitemap.xml)
+- [MCP server card](https://zulfihuda.com/.well-known/mcp/server-card.json)
+- [Portfolio data](https://zulfihuda.com/assets/portfolio.json)
+
+MCP endpoint: https://zulfihuda.com/mcp.php (stateless JSON-RPC over HTTP POST; read-only tools and resources). WebMCP tools register on the homepage only in browsers supporting navigator.modelContext. Neither interface sends email, books services or changes site data.
